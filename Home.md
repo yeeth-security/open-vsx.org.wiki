@@ -21,6 +21,7 @@ The following pages provide guidelines on the administration of open-vsx.org:
  * [Revoking publisher contributions](./Guidelines-on-Revoking-Publisher-Contributions)
  * [Activity Statistics](./Activity-Statistics)
  * [Managing the Banner](./Managing-Banner)
+ * [Extension Scans](./Extension-Scans)
 
 ## Deployment
 The following provided details on the current deployment at open-vsx.org
